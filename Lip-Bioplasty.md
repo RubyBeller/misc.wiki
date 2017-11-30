@@ -1,4 +1,4 @@
-![](https://www.pexels.com/photo/clean-pink-dentist-surgery-69686/)
+![](https://cdn.pixabay.com/photo/2017/01/29/21/16/nurse-2019420_960_720.jpg)
 Bioplasty is one of the most sought-after aesthetic procedures these days, as there is no doubt that people's general opinion about lips is that these are an essential component of the face.
 
 ## The Reasons for Bioplasty
